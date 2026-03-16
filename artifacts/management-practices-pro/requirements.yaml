@@ -1,0 +1,16 @@
+packages:
+  "framer-motion": "For premium floating animations, page transitions, and smooth UI micro-interactions"
+  "recharts": "For the dashboard performance charts and analytics visualization"
+  "canvas-confetti": "To provide premium celebratory effects upon passing quizzes"
+  "lucide-react": "For beautiful, consistent iconography across the application"
+
+images:
+  - path: "artifacts/management-practices-pro/public/images/hero-abstract.png"
+    description: "Premium abstract 3D geometric shapes floating in a dark deep blue and purple space with neon pink glowing edges, ultra modern SaaS style"
+    aspect_ratio: "16:9"
+
+notes:
+  - Application is entirely frontend-based using localStorage for persistence
+  - Implements complete custom authentication flow without backend
+  - Uses glassmorphism design language with dark/light mode support
+  - Wouter used for routing

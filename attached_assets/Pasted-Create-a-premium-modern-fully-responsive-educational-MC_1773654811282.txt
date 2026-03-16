@@ -1,0 +1,264 @@
+Create a premium, modern, fully responsive educational MCQ website with login system.
+
+Website name:
+Management Practices Pro
+
+Important instruction:
+Use ONLY the MCQs from my provided document file.
+Do NOT add extra MCQs, do NOT add extra subjects, and do NOT change the topic names.
+The website content must be based only on these topics and MCQs from my document:
+
+3.1 Quality Circle, Kaizen, Six Sigma, TQM
+3.1.1 Quality Circle
+3.1.2 Kaizen
+3.1.3 Six Sigma
+3.1.4 TQM
+
+3.2 Kanban Card System, TPM, Lean Manufacturing
+3.2.1 5S
+3.2.2 Kanban Card System
+3.2.3 TPM
+3.2.4 Lean Manufacturing
+
+The website must look 100 times better than a normal student website and better than the reference video/site.
+Make it look like a premium SaaS product designed by an expert UI/UX designer and senior frontend developer.
+
+-----------------------------------
+MAIN REQUIREMENTS
+-----------------------------------
+
+1. LOGIN / AUTHENTICATION
+Create a beautiful premium login page with:
+- student login form
+- email field
+- password field
+- show/hide password
+- remember me checkbox
+- forgot password link
+- login button
+- signup button
+- social style modern layout
+- glassmorphism or modern card UI
+- animated background shapes
+- mobile responsive design
+
+Also create:
+- signup/register page
+- name, email, password, confirm password
+- validation messages
+- clean success message after signup
+
+After login, redirect user to dashboard/homepage.
+
+-----------------------------------
+2. HOME PAGE
+-----------------------------------
+
+Create a stunning homepage with:
+- premium sticky navbar
+- logo
+- menu items: Home, Topics, MCQs, Quiz, Dashboard, About, Contact, Login
+- hero section with strong heading:
+  "Master Management Practices with Smart MCQ Learning"
+- subtitle based on my exact topics
+- CTA buttons:
+  "Start Learning"
+  "Take Quiz"
+- animated gradients
+- floating icons/shapes
+- professional education-tech theme
+- modern premium layout
+
+-----------------------------------
+3. USE ONLY MY DOCUMENT MCQs
+-----------------------------------
+
+The MCQ data must come ONLY from my uploaded document.
+Do not invent extra questions.
+Do not use internet questions.
+Do not add unrelated content.
+
+Create topic sections/pages only for:
+- Quality Circle
+- Kaizen
+- Six Sigma
+- TQM
+- 5S
+- Kanban Card System
+- TPM
+- Lean Manufacturing
+
+Each topic should display only the MCQs from my document file.
+
+-----------------------------------
+4. MCQ SYSTEM
+-----------------------------------
+
+Build a professional MCQ solving system with:
+- one question card at a time
+- four options
+- clean option buttons
+- selected option highlight
+- "Check Answer" button
+- answer should remain hidden until user clicks
+- after checking, show:
+  - correct / wrong
+  - correct answer
+  - explanation placeholder
+- "Next Question" button
+- progress indicator
+- question number
+- score counter
+
+Also add:
+- topic wise practice mode
+- mixed quiz mode
+- final result page
+- correct answers count
+- wrong answers count
+- percentage
+- motivational performance message
+
+-----------------------------------
+5. DASHBOARD
+-----------------------------------
+
+Create a premium student dashboard after login:
+- welcome card
+- total topics
+- total MCQs
+- quizzes attempted
+- average score
+- strongest topic
+- weakest topic
+- recent activity
+- performance chart
+- continue learning button
+
+-----------------------------------
+6. TOPICS PAGE
+-----------------------------------
+
+Create premium topic cards for:
+- Quality Circle
+- Kaizen
+- Six Sigma
+- TQM
+- 5S
+- Kanban Card System
+- TPM
+- Lean Manufacturing
+
+Each card should have:
+- topic title
+- short description
+- MCQ count
+- button: Practice Now
+
+-----------------------------------
+7. QUIZ PAGE
+-----------------------------------
+
+Create advanced quiz page with:
+- topic selection dropdown
+- mixed topic mode
+- timer option
+- progress bar
+- previous and next buttons
+- submit quiz button
+- final result summary
+- retry quiz button
+- review answers button
+
+-----------------------------------
+8. UI / UX STYLE
+-----------------------------------
+
+Design must be:
+- premium
+- ultra modern
+- clean
+- smooth animated
+- fully responsive
+- better than common tutorial websites
+- attractive on mobile and desktop
+
+Use:
+- gradient backgrounds
+- glassmorphism cards
+- soft shadows
+- rounded corners
+- elegant typography
+- hover effects
+- smooth transitions
+- dashboard style layout
+- modern icons
+- no outdated design
+
+Color theme:
+- deep blue
+- purple
+- white
+- slight neon/glow accents
+
+-----------------------------------
+9. EXTRA FEATURES
+-----------------------------------
+
+Add:
+- dark/light mode toggle
+- search bar for topics
+- filter by topic
+- loading animation
+- empty state screens
+- logout button
+- profile dropdown
+- save quiz results in localStorage
+- remember logged in user in localStorage
+- mobile navigation menu
+
+-----------------------------------
+10. TECHNICAL REQUIREMENTS
+-----------------------------------
+
+Build using:
+- HTML
+- CSS
+- JavaScript
+
+Files:
+- index.html
+- login.html
+- signup.html
+- style.css
+- script.js
+
+Code must be:
+- clean
+- well-structured
+- reusable
+- professional
+- easy to edit
+
+Use localStorage for:
+- login session
+- signup data
+- quiz scores
+- recent attempts
+
+-----------------------------------
+11. VERY IMPORTANT CONTENT RULE
+-----------------------------------
+
+Use ONLY the MCQs from my uploaded document file.
+Do not add any extra questions.
+Keep all topic names exactly as given.
+Organize the document MCQs topic-wise in the website.
+The website should look premium and world-class, but content must stay faithful to my file only.
+
+-----------------------------------
+12. FINAL OUTPUT
+-----------------------------------
+
+Generate full working code for all pages with professional styling and interactive functionality.
+The final result must look like a high-end educational product, much better than ordinary reference sites or videos.
